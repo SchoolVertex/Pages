@@ -1,18 +1,8 @@
 {
   "PortFolio": [
     {
-      "Image": "https://res.cloudinary.com/bashbook3/image/upload/v1681699480/School%20Logos/lotuslap.jpg",
-      "Name": "Lotus Lap Public Schools",
-      "Address": ""
-    },
-    {
       "Image": "https://res.cloudinary.com/bashbook3/image/upload/v1678518421/School%20Logos/Ambitus_School.jpg",
       "Name": "Ambitus School",
-      "Address": ""
-    },
-    {
-      "Image": "https://res.cloudinary.com/bashbook3/image/upload/v1685947357/School%20Logos/KeralaModelSchool.jpg",
-      "Name": "Kerala Model School",
       "Address": ""
     },
     {
@@ -21,23 +11,8 @@
       "Address": ""
     },
     {
-      "Image": "https://res.cloudinary.com/bashbook3/image/upload/v1685948584/School%20Logos/68.jpg",
-      "Name": "Little Scholar School",
-      "Address": ""
-    },
-    {
-      "Image": "https://res.cloudinary.com/bashbook3/image/upload/v1685948700/School%20Logos/sage.jpg",
-      "Name": "Sage High School",
-      "Address": ""
-    },
-    {
       "Image": "https://res.cloudinary.com/bashbook3/image/upload/v1685948802/School%20Logos/76.jpg",
       "Name": "VIDYODAYA APEX SCHOOL",
-      "Address": ""
-    },
-    {
-      "Image": "https://res.cloudinary.com/bashbook3/image/upload/v1685948956/School%20Logos/36.jpg",
-      "Name": "Gowtham Model School",
       "Address": ""
     },
     {
@@ -172,7 +147,7 @@
   ],
   "Testimonials": [
     {
-      "Image": "https://res.cloudinary.com/deiccaugl/image/upload/v1781068820/153%20school/153_logo_dp1vd3.png",
+      "Image": "https://cdn.jsdelivr.net/gh/SchoolVertex/Pages/Portfolio%20Logo/Portfolio%20Logo/153-logo.jpg",
       "Message": "School Vertex is helping us by filling the gap between parents and the school. Their attendance, homework, sylabus tracking and communication modules have helped our teachers tremendously in keeping a track of students performance",
       "Name": "G Bheeshma Reddy",
       "SchoolName": "GVR Group Schools",
