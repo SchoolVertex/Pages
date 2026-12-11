@@ -141,8 +141,30 @@
     return String(q.t || q.token || "").trim();
   }
 
+  /** WhatsApp / AISensy CTA value: ?Id=a-b-c (or ?id=…). */
+  function compactId() {
+    var q = queryParams();
+    if (hasOwnNonEmpty(q, "Id")) return String(q.Id).trim();
+    if (hasOwnNonEmpty(q, "id")) return String(q.id).trim();
+    return "";
+  }
+
+  /** Signed token or WhatsApp compact Id (used by Exam-Report). */
+  function hasShareAccess() {
+    return !!token() || !!compactId();
+  }
+
   function url(name) {
-    return apiBase() + "/ReportShare/" + name + "?t=" + encodeURIComponent(token());
+    var base = apiBase() + "/ReportShare/" + name;
+    var t = token();
+    if (t) {
+      return base + "?t=" + encodeURIComponent(t);
+    }
+    var id = compactId();
+    if (id) {
+      return base + "?Id=" + encodeURIComponent(id);
+    }
+    return base + "?t=";
   }
 
   function isLocalHost(hostname) {
@@ -449,6 +471,8 @@
     hasToken: function () {
       return !!token();
     },
+    compactId: compactId,
+    hasShareAccess: hasShareAccess,
     url: url,
     loadStudentCertificate: loadStudentCertificate,
     loadAdmission: loadAdmission,

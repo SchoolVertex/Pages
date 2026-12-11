@@ -610,8 +610,9 @@
       $scope.today = new Date();
       $scope.errorMessage = '';
 
-      if (!ReportShare.hasToken()) {
-        $scope.errorMessage = 'Open this report from the School Vertex app (share link).';
+      // App share links use ?t=…; WhatsApp CTAs use ?Id=orgId-examId-userId.
+      if (!ReportShare.hasShareAccess()) {
+        $scope.errorMessage = 'Report ID is required in the URL. Example: ?Id=orgId-examId-userId';
         return;
       }
 
