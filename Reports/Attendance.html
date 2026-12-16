@@ -887,8 +887,9 @@
         $scope.userId = parseId(query.StudentId || query.studentId || query.UserId || query.userId);
         $scope.orgId = parseId(query.OrgId || query.orgId || query.SchoolId || query.schoolId);
 
-        if (!ReportShare.hasToken()) {
-          $scope.error = 'Open this report from the School Vertex app (share link).';
+        // App share links use ?t=…; WhatsApp CTAs use ?Id=userId-orgId.
+        if (!ReportShare.hasShareAccess()) {
+          $scope.error = 'Report ID is required in the URL. Example: ?Id=userId-orgId';
           return;
         }
 $scope.isLoading = true;

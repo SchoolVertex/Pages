@@ -798,8 +798,9 @@ angular.module('feeApp', [])
     $scope.loadFeeSummary = function() {
         $scope.filters = readFiltersFromUrl();
 
-        if (!ReportShare.hasToken()) {
-            $scope.errorMessage = 'Open this report from the School Vertex app (share link).';
+        // App share links use ?t=…; WhatsApp CTAs use ?Id=schoolId-userId-yearId.
+        if (!ReportShare.hasShareAccess()) {
+            $scope.errorMessage = 'Report ID is required in the URL. Example: ?Id=schoolId-userId-yearId';
             return;
         }
 
